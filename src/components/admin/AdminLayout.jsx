@@ -513,6 +513,10 @@ useEffect(() => {
             🏭 Production
           </SideLink>
 
+        <SideLink to="/admin/v3-reconciliation">
+          V3 Reconciliation
+        </SideLink>
+
           <SideLink to="/admin/orders">
             📦 Orders
           </SideLink>

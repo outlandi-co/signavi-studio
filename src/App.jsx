@@ -27,6 +27,7 @@ import CartDrawer from "./components/CartDrawer"
 import AccountDrawer from "./components/AccountDrawer"
 
 import AdminLayout from "./components/admin/AdminLayout"
+import V3ReconciliationMonitor from "./pages/admin/V3ReconciliationMonitor"
 import CustomerRoute from "./components/guards/CustomerRoute"
 import AdminRoute from "./components/admin/AdminRoute"
 
@@ -379,6 +380,7 @@ function AppContent() {
           <Route element={<AdminLayout />}>
             <Route index element={<ProductionBoard />} />
             <Route path="production" element={<ProductionBoard />} />
+            <Route path="v3-reconciliation" element={<V3ReconciliationMonitor />} />
 
             <Route path="orders" element={<Orders />} />
             <Route path="order/:id" element={<AdminOrderDetail />} />
